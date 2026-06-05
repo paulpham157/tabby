@@ -12,6 +12,6 @@
     "pnpm": ">=9"
   },
   "devDependencies": {
-    "turbo": "^1.13.3"
+    "turbo": "^2.9.14"
   }
 }

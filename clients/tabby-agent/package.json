@@ -91,7 +91,7 @@
     "typescript": "^5.3.2",
     "undici": "^6.19.2",
     "uri-js": "^4.4.1",
-    "uuid": "^9.0.0",
+    "uuid": "^14.0.0",
     "vscode-languageserver": "^9.0.1",
     "vscode-languageserver-protocol": "^3.17.5",
     "vscode-languageserver-textdocument": "^1.0.11",
