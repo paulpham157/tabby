@@ -21,7 +21,7 @@
   },
   "devDependencies": {
     "@rollup/plugin-typescript": "^12.1.1",
-    "rollup": "^4.27.3",
+    "rollup": "^4.59.0",
     "typescript": "^5.3.3"
   }
 }
